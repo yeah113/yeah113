@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">yeah113 — Build useful things.</title>
+  <desc id="desc">AI automation, practical software, and connected workflows.</desc>
+  <rect width="1280" height="440" rx="20" fill="#f4f2eb"/>
+  <g fill="none" stroke="#d6ddd3" stroke-width="1">
+    <path d="M64 80H1216M64 360H1216M952 80V360"/>
+    <path d="M992 120H1176M992 160H1176M992 200H1176M992 240H1176M992 280H1176M992 320H1176M992 120V320M1038 120V320M1084 120V320M1130 120V320M1176 120V320"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+    <text x="64" y="51" fill="#17684b" font-size="19" font-weight="700" letter-spacing="3">YEAH113 / BUILDER</text>
+    <text x="1216" y="51" text-anchor="end" fill="#60706a" font-size="15" letter-spacing="2">IDEAS → WORKING TOOLS</text>
+    <text x="60" y="183" fill="#142d29" font-size="76" font-weight="750" letter-spacing="-4">Build useful things.</text>
+    <text x="64" y="253" fill="#17684b" font-size="49" font-weight="600" letter-spacing="-2">Make work flow.</text>
+    <text x="66" y="309" fill="#60706a" font-size="22" letter-spacing="1">AI AUTOMATION · ERP WORKFLOWS · KNOWLEDGE TOOLS</text>
+    <text x="64" y="405" fill="#60706a" font-size="18">Curiosity → Code → Everyday impact</text>
+    <text x="1216" y="405" text-anchor="end" fill="#17684b" font-size="18" font-weight="600">THINK CLEARLY. SHIP CAREFULLY.</text>
+  </g>
+  <g fill="#f4f2eb" stroke="#17684b" stroke-width="3">
+    <path d="M1015 157H1084V218H1152V284" fill="none"/>
+    <rect x="996" y="138" width="38" height="38" rx="10"/>
+    <rect x="1065" y="199" width="38" height="38" rx="10"/>
+    <rect x="1133" y="265" width="38" height="38" rx="10"/>
+  </g>
+  <circle cx="1015" cy="157" r="5" fill="#17684b"/>
+  <circle cx="1084" cy="218" r="5" fill="#17684b"/>
+  <circle cx="1152" cy="284" r="5" fill="#17684b"/>
+</svg>
