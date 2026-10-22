@@ -38,6 +38,17 @@
 
 <br>
 
+## 参与开发
+
+| 项目 | 关注方向 |
+| :--- | :--- |
+| [思绪思维导图 ↗](https://github.com/DY13208/mind-map) | 协同编辑、移动端体验、企业微信登录与知识工作流 |
+| [Cognee ↗](https://github.com/DY13208/cognee) | 知识图谱与 AI 记忆应用、登录集成与业务界面优化 |
+
+<sub>以上链接指向参与开发的原项目；个人开发版本另存于私有仓库。</sub>
+
+<br>
+
 ## 常用工具
 
 **Python · TypeScript · Vue · FastAPI · Flask**  
