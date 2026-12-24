@@ -1,58 +1,29 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg">
-  <img alt="yeah113 — Build useful things. Make work flow." src="assets/cover-light.svg" width="100%">
+  <img src="assets/cover-light.svg" width="100%" alt="yeah113 · Build useful things.">
 </picture>
+</p>
 
-<br>
+你好，我是 **yeah113**。我用 Python 和 TypeScript 把 ERP、知识库和 AI 助手接到一起。
 
-### 你好，我是 yeah113 👋
+做自动化时，我希望每笔订单都能追溯到原始记录，批量操作可以先预览，数据迁移失败也能回滚。
 
-把真实业务里的重复工作，变成顺手、可靠的工具。
+## [wb-migrate](https://github.com/yeah113/wb-migrate)
 
-我关注 **AI、自动化、企业工作流与知识应用**，喜欢从一个具体问题出发，把脚本、接口和界面连接起来，让工具进入日常工作。
+**WorkBuddy 备份与迁移工具**　·　[发布记录](https://github.com/yeah113/wb-migrate/releases)
 
-<br>
+换电脑时，可以只迁移常用的 Skills 和配置，也可以做一次完整备份。导入后用 `doctor` 检查有没有遗漏，出错时可以从快照回滚。
 
-## 正在打磨
+支持 macOS、Windows 和 Linux，核心脚本只用 Python 标准库。
 
-| 方向 | 我关心的事 |
-| :--- | :--- |
-| **AI × 工作流** | 将 SOP 和业务规则整理为可执行的 Skills，让操作有预览、有确认、有反馈 |
-| **ERP × 自动化** | 连接订单、库存、调拨和财务流程，减少重复查询与手工整理 |
-| **知识 × 协作** | 用品牌知识助手、思维导图和快捷工具，让信息更容易被找到和使用 |
+[快速开始](https://github.com/yeah113/wb-migrate#快速开始)　·　[下载最新版本](https://github.com/yeah113/wb-migrate/releases/latest)　·　[反馈问题](https://github.com/yeah113/wb-migrate/issues)
 
-<br>
+## 开源贡献 · Pull Requests
 
-## 公开作品
-
-### [↗ wb-migrate](https://github.com/yeah113/wb-migrate)
-
-**WorkBuddy 全局备份与迁移工具**
-
-用一个轻量的 Python 工具，处理配置、Skills 与工作数据的备份和迁移。
-
-`跨平台`　`按模块导出`　`SHA-256 校验`　`冲突处理`　`快照回滚`　`敏感信息脱敏`
-
-[阅读文档 →](https://github.com/yeah113/wb-migrate#readme) · [反馈问题 →](https://github.com/yeah113/wb-migrate/issues)
-
-<br>
-
-## 参与开发
-
-| 项目 | 关注方向 |
-
-
-## 常用工具
-
-**Python · TypeScript · Vue · FastAPI · Flask**  
-PostgreSQL · MySQL · Docker · Git · MCP · Agent Skills
-
-<br>
+- **[pdfplumber #1488](https://github.com/jsvine/pdfplumber/pull/1488)**　解析嵌套 PDF 标签时，在内层结束后恢复外层标签和内容编号。
+- **[python-markdownify #361](https://github.com/matthewwithanm/python-markdownify/pull/361)**　HTML 转 Markdown 时，正确识别含星号或查询参数的自动链接。
 
 ---
 
-<p align="center">
-  <sub>从业务问题出发，把工具做小，把流程走通，让AI给工作带来更多。</sub><br>
-  <a href="https://github.com/yeah113?tab=repositories"><sub>查看我的仓库 ↗</sub></a>
-</p>
+[全部公开仓库 ↗](https://github.com/yeah113?tab=repositories)　·　[我提交的 PR ↗](https://github.com/search?q=is%3Apr+author%3Ayeah113&type=pullrequests)
