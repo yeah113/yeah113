@@ -5,17 +5,17 @@
 </picture>
 </p>
 
-**Forward Deployed Engineer (FDE) · AI 产品经理**
+**Forward Deployed Engineer · AI 产品经理**
 
-我和一线用户一起梳理工作流程，再用 Python、TypeScript 和 MCP 把 AI 助手接入 ERP 和知识库。
+我和一线用户梳理流程，用 Python、TypeScript 和 MCP 把 AI 助手接入 ERP 和知识库。
 
 ## 「按上次的订单再来一单」
 
 上次买的是无糖还是原味？我会让助手把两笔相似订单的规格并排列出，等用户选定再生成草稿。提交超时后，先查订单是否已创建，避免重复下单。
 
-[看订单助手设计示例 →](https://github.com/yeah113/yeah113/blob/main/order-assistant.md)　含对话原型和 5 个验收用例。
+[看订单助手设计示例 →](https://github.com/yeah113/yeah113/blob/main/order-assistant.md)　对话原型与 5 项验收
 
-## 换了电脑，昨天的 AI 工作还能接着做吗？
+## 换台电脑，接着用昨天的 AI 助手
 
 我做了 [**wb-migrate**](https://github.com/yeah113/wb-migrate)，让 WorkBuddy 用户可以只带走常用技能，也能迁移全部 12 个模块。
 
@@ -26,7 +26,7 @@
 ## 我提交的 Pull Requests
 
 - **[Ragas #3358](https://github.com/vibrantlabsai/ragas/pull/3358)**　修复流式消息解析，让评测工具不再把智能体的有效回答记为空白。
-- **[Hugging Face Chat UI #2860](https://github.com/huggingface/chat-ui/pull/2860)**　跨标签页停止生成时，去掉重复回答，保留工具调用卡片。
+- **[Hugging Face Chat UI #2860](https://github.com/huggingface/chat-ui/pull/2860)**　跨标签页停止生成时，去重并保留工具卡片。
 
 文档解析　[PDF 嵌套标签](https://github.com/jsvine/pdfplumber/pull/1488)　·　[HTML 转 Markdown 时的链接识别](https://github.com/matthewwithanm/python-markdownify/pull/361)
 
