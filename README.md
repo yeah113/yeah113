@@ -1,29 +1,35 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" width="100%" alt="yeah113 · Build useful things.">
+  <img src="assets/cover-light.svg" width="100%" alt="yeah113 · FDE · AI Product Manager">
 </picture>
 </p>
 
-你好，我是 **yeah113**。我用 Python 和 TypeScript 把 ERP、知识库和 AI 助手接到一起。
+**Forward Deployed Engineer (FDE) · AI 产品经理**
 
-做自动化时，我希望每笔订单都能追溯到原始记录，批量操作可以先预览，数据迁移失败也能回滚。
+我和一线用户一起梳理工作流程，再用 Python、TypeScript 和 MCP 把 AI 助手接入 ERP 和知识库。
 
-## [wb-migrate](https://github.com/yeah113/wb-migrate)
+## 「按上次的订单再来一单」
 
-**WorkBuddy 备份与迁移工具**　·　[发布记录](https://github.com/yeah113/wb-migrate/releases)
+上次买的是无糖还是原味？我会让助手把两笔相似订单的规格并排列出，等用户选定再生成草稿。提交超时后，先查订单是否已创建，避免重复下单。
 
-换电脑时，可以只迁移常用的 Skills 和配置，也可以做一次完整备份。导入后用 `doctor` 检查有没有遗漏，出错时可以从快照回滚。
+[看订单助手设计示例 →](https://github.com/yeah113/yeah113/blob/main/order-assistant.md)　含对话原型和 5 个验收用例。
 
-支持 macOS、Windows 和 Linux，核心脚本只用 Python 标准库。
+## 换了电脑，昨天的 AI 工作还能接着做吗？
 
-[快速开始](https://github.com/yeah113/wb-migrate#快速开始)　·　[下载最新版本](https://github.com/yeah113/wb-migrate/releases/latest)　·　[反馈问题](https://github.com/yeah113/wb-migrate/issues)
+我做了 [**wb-migrate**](https://github.com/yeah113/wb-migrate)，让 WorkBuddy 用户可以只带走常用技能，也能迁移全部 12 个模块。
 
-## 开源贡献 · Pull Requests
+为避免覆盖新电脑上的文件，恢复前可以先预览。恢复后用 `doctor` 查漏，出错时还能[回滚](https://github.com/yeah113/wb-migrate#回滚机制)。自测会比对预览前后的文件路径和内容摘要，检查用户文件有没有被改动。
 
-- **[pdfplumber #1488](https://github.com/jsvine/pdfplumber/pull/1488)**　解析嵌套 PDF 标签时，在内层结束后恢复外层标签和内容编号。
-- **[python-markdownify #361](https://github.com/matthewwithanm/python-markdownify/pull/361)**　HTML 转 Markdown 时，正确识别含星号或查询参数的自动链接。
+[下载工具](https://github.com/yeah113/wb-migrate/releases/latest)　·　[预览测试源码](https://github.com/yeah113/wb-migrate/blob/v3.4.0/scripts/wb_migrate.py#L4259-L4271)　·　[复现 23 项自测](https://github.com/yeah113/wb-migrate#验证方式)
+
+## 我提交的 Pull Requests
+
+- **[Ragas #3358](https://github.com/vibrantlabsai/ragas/pull/3358)**　修复流式消息解析，让评测工具不再把智能体的有效回答记为空白。
+- **[Hugging Face Chat UI #2860](https://github.com/huggingface/chat-ui/pull/2860)**　跨标签页停止生成时，去掉重复回答，保留工具调用卡片。
+
+文档解析　[PDF 嵌套标签](https://github.com/jsvine/pdfplumber/pull/1488)　·　[HTML 转 Markdown 时的链接识别](https://github.com/matthewwithanm/python-markdownify/pull/361)
 
 ---
 
-[全部公开仓库 ↗](https://github.com/yeah113?tab=repositories)　·　[我提交的 PR ↗](https://github.com/search?q=is%3Apr+author%3Ayeah113&type=pullrequests)
+[全部公开仓库 ↗](https://github.com/yeah113?tab=repositories)　·　[查看 PR 进展 ↗](https://github.com/search?q=is%3Apr+author%3Ayeah113&type=pullrequests)
