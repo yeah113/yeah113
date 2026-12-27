@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" width="100%" alt="yeah113 · FDE · AI Product Manager">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sonar-dark.svg">
+  <img src="assets/sonar-light.svg" width="100%" alt="yeah113 · FDE · AI Product Manager">
 </picture>
 </p>
 
