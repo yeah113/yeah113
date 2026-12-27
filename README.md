@@ -1,8 +1,5 @@
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/folio-dark.svg">
-  <img src="assets/folio-light.svg" width="100%" alt="yeah113 · FDE · AI Product Manager">
-</picture>
+  <img src="assets/whale-studio.png" width="100%" alt="程序员在海底工作室写代码，机械蓝鲸从窗外游过，黑猫蜷在桌上">
 </p>
 
 **Forward Deployed Engineer · AI 产品经理**
